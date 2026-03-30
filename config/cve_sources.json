@@ -1,0 +1,12 @@
+{
+  "sources": [
+    {
+      "name": "searchsploit",
+      "type": "local",
+      "enabled": true,
+      "path": "/usr/share/exploitdb",
+      "description": "Kali内置ExploitDB"
+    }
+  ],
+  "update_interval_hours": 24
+}

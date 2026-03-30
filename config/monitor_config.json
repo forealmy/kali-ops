@@ -1,0 +1,12 @@
+{
+  "baseline_path": "reports/baseline_latest.json",
+  "scan_interval_hours": 24,
+  "alert_webhook": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=9fa3ae68-e44b-4231-ba5e-5e2bd0323ca6",
+  "alert_channels": ["wechat"],
+  "high_risk_ports": [22, 3306, 3389, 5432, 6379, 1433, 445, 23, 21, 5900],
+  "risk_score_delta_threshold": 20,
+  "cve_alert_threshold": 6.0,
+  "windows_task_name": "KaliOpsDailyMonitor",
+  "kali_cron_time": "0 2 * * *",
+  "scan_targets": ""
+}

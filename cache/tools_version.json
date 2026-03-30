@@ -1,0 +1,132 @@
+{
+  "scan_time": "2026-03-24 11:30:40",
+  "host": "192.168.73.129",
+  "summary": {
+    "total": 17,
+    "ok": 16,
+    "error": 0,
+    "unknown": 1
+  },
+  "warnings": [],
+  "tools": [
+    {
+      "name": "nmap",
+      "cmd": "nmap --version 2>&1 | head -1",
+      "version": "7.95",
+      "status": "ok",
+      "raw": "Nmap version 7.95 ( https://nmap.org )"
+    },
+    {
+      "name": "sqlmap",
+      "cmd": "sqlmap --version 2>&1 | head -2",
+      "version": "1.9.11",
+      "status": "ok",
+      "raw": "1.9.11#stable"
+    },
+    {
+      "name": "dirb",
+      "cmd": "dirb 2>&1 | head -5",
+      "version": "2.22",
+      "status": "ok",
+      "raw": "-----------------\nDIRB v2.22    \nBy The Dark Raver\n-----------------"
+    },
+    {
+      "name": "gobuster",
+      "cmd": "gobuster version 2>&1",
+      "version": "No help topic for 'version'",
+      "status": "unknown",
+      "raw": "No help topic for 'version'"
+    },
+    {
+      "name": "whatweb",
+      "cmd": "whatweb --version 2>&1 | head -3",
+      "version": "0.6.3",
+      "status": "ok",
+      "raw": "WhatWeb version 0.6.3 ( https://morningstarsecurity.com/research/whatweb/ )"
+    },
+    {
+      "name": "nikto",
+      "cmd": "nikto -Version 2>&1 | head -3",
+      "version": "2.5.0",
+      "status": "ok",
+      "raw": "Nikto 2.5.0 (LW 2.5)"
+    },
+    {
+      "name": "wpscan",
+      "cmd": "wpscan --version 2>&1",
+      "version": "_______________________________________________________________",
+      "status": "ok",
+      "raw": "_______________________________________________________________\n         __          _______   _____\n         \\ \\        / /  __ \\ / ____|\n          \\ \\  /\\  / /| |__) | (___   ___  __ _ _ __ ®\n      "
+    },
+    {
+      "name": "hydra",
+      "cmd": "hydra 2>&1 | head -3",
+      "version": "9.6",
+      "status": "ok",
+      "raw": "Hydra v9.6 (c) 2023 by van Hauser/THC & David Maciejak - Please do not use in military or secret service organizations, or for illegal purposes (this is non-binding, these *** ignore laws and ethics a"
+    },
+    {
+      "name": "msfconsole",
+      "cmd": "msfconsole --version 2>&1 | head -3",
+      "version": "6.4.99-dev",
+      "status": "ok",
+      "raw": "Framework Version: 6.4.99-dev"
+    },
+    {
+      "name": "john",
+      "cmd": "john --version 2>&1 | head -1",
+      "version": "Created directory: /home/kali/.john",
+      "status": "ok",
+      "raw": "Created directory: /home/kali/.john"
+    },
+    {
+      "name": "hashcat",
+      "cmd": "hashcat --version 2>&1 | head -1",
+      "version": "7.1.2",
+      "status": "ok",
+      "raw": "v7.1.2"
+    },
+    {
+      "name": "wifite",
+      "cmd": "wifite --help 2>&1 | head -3",
+      "version": "2.7.0",
+      "status": "ok",
+      "raw": "\u001b[32m  .     \u001b[37m\u001b[2m     \u001b[0m\u001b[32m     .    \u001b[0m\n \u001b[32m.´  ·  .\u001b[37m\u001b[2m     \u001b[0m\u001b[32m.  ·  `.  \u001b[32mwifite2 \u001b[2m2.7.0\u001b[0m\n \u001b[32m:  :  : \u001b[37m\u001b[2m (¯) \u001b[0m\u001b[32m :  :  :  \u001b[0m\u001b[2ma wireless auditor b"
+    },
+    {
+      "name": "python3",
+      "cmd": "python3 --version 2>&1",
+      "version": "3.13.9",
+      "status": "ok",
+      "raw": "Python 3.13.9"
+    },
+    {
+      "name": "pip3",
+      "cmd": "pip3 list 2>&1 | grep -iE 'requests|paramiko|scapy'",
+      "version": "4.0.0",
+      "status": "ok",
+      "raw": "paramiko                       4.0.0\nrequests                       2.32.5\nrequests-file                  2.1.0\nscapy                          2.6.1\ntypes-paramiko                 3.5\ntypes-requests  "
+    },
+    {
+      "name": "git",
+      "cmd": "git --version 2>&1",
+      "version": "2.51.0",
+      "status": "ok",
+      "raw": "git version 2.51.0"
+    },
+    {
+      "name": "gcc",
+      "cmd": "gcc --version 2>&1 | head -1",
+      "version": "15.2.0-7",
+      "status": "ok",
+      "raw": "gcc (Debian 15.2.0-7) 15.2.0"
+    },
+    {
+      "name": "searchsploit",
+      "cmd": "searchsploit --version 2>&1 | head -2",
+      "version": "/usr/bin/searchsploit: illegal option -- -",
+      "status": "ok",
+      "raw": "/usr/bin/searchsploit: illegal option -- -\n  Usage: searchsploit [options] term1 [term2] ... [termN]"
+    }
+  ]
+}

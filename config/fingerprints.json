@@ -1,0 +1,43 @@
+{
+  "fingerprint_rules": [
+    {
+      "name": "泛微OA ecology",
+      "port": 8080,
+      "path": "/wui/index.html",
+      "keywords": ["ecology", "ecology_JSessionid", "jquery_wev8"],
+      "risk_boost": 30,
+      "level": "P1"
+    },
+    {
+      "name": "致远OA",
+      "port": 80,
+      "path": "/seeyon",
+      "keywords": ["seeyon", "A8", "formlogin"],
+      "risk_boost": 25,
+      "level": "P1"
+    },
+    {
+      "name": "通达OA",
+      "port": 80,
+      "path": "/td_api/",
+      "keywords": ["tongda", "td_api"],
+      "risk_boost": 20,
+      "level": "P1"
+    },
+    {
+      "name": "Apache Tomcat",
+      "port": 8080,
+      "path": "/",
+      "keywords": ["Apache-Coyote", "Tomcat", "Coyote"],
+      "risk_boost": 5,
+      "level": "P3"
+    },
+    {
+      "name": "Jetty",
+      "port": 9090,
+      "keywords": ["Jetty", "Sessions Inspector"],
+      "risk_boost": 10,
+      "level": "P2"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "description": "内网横向移动扫描配置 - 基于已授权 Kali 跳板机",
+  "jump_host": {
+    "host": "192.168.73.129",
+    "port": 22,
+    "user": "kali",
+    "ssh_key": "C:\\Users\\xxx\\.ssh\\id_rsa"
+  },
+  "internal_networks": [
+    {
+      "subnet": "10.100.11.0/24",
+      "known_hosts": ["10.100.11.70"],
+      "description": "内网API1网段"
+    },
+    {
+      "subnet": "10.100.9.0/24",
+      "known_hosts": ["10.100.9.141"],
+      "description": "内网API2网段"
+    },
+    {
+      "subnet": "10.100.4.0/24",
+      "known_hosts": ["10.100.4.206"],
+      "description": "内网Portal网段"
+    }
+  ],
+  "scan_ports": [22, 80, 443, 445, 389, 3306, 3389, 5432, 5985, 6379, 8080, 8082],
+  "service_detection_ports": [22, 80, 443, 445, 389, 3306, 3389, 5432, 5985, 6379, 8080],
+  "domain_ports": {
+    "ldap": 389,
+    "smb": 445,
+    "winrm": 5985
+  },
+  "credential_tests": {
+    "ssh_key_reuse": {
+      "enabled": false,
+      "description": "SSH密钥复用检测（需目标机有对应公钥）",
+      "default_key": "/root/.ssh/id_rsa"
+    },
+    "db_weak_password": {
+      "enabled": false,
+      "description": "数据库弱口令检测（需额外授权）",
+      "wordlist": "/usr/share/wordlists/rockyou.txt"
+    }
+  },
+  "nmap_timing": "T4",
+  "nmap_extra_args": "--max-retries 2",
+  "output": {
+    "report_prefix": "lateral_movement",
+    "format": "json"
+  },
+  "safety": {
+    "read_only": true,
+    "no_destructive": true,
+    "description": "仅做侦察检测，不执行破坏性横向移动"
+  }
+}
